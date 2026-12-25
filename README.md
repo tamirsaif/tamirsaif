@@ -1,34 +1,30 @@
-# Hi, I'm Tamir Saif 👋
+# Hi, I'm Tamir Saif
 
-🎓 Computer Science student at the University of Waterloo  
-💻 Interested in software development, AI, and building useful products  
-🚀 Hackathon organizer and aspiring software engineer
+Computer Science (Co-op) student at the University of Waterloo,
+interested in software engineering, AI, and building technically
+challenging applications.
 
-## About Me
+[LinkedIn](https://www.linkedin.com/in/tamir-saif-639b2931b/) · [Devpost](https://devpost.com/saiftamir14)
 
-I'm a Computer Science student who enjoys building web applications, experimenting with AI, and turning ideas into working products. Through hackathons and personal projects, I've explored full-stack development, AI integration, and interactive applications.
+## Featured Projects
 
-I'm always looking to learn new technologies, collaborate with other developers, and take on interesting challenges.
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [CineMatch](https://github.com/tamirsaif/cinematch-app) · [Live Demo](https://cinematch-ivory-six.vercel.app) | Social film diary with explainable recommendations, personalized taste profiles, and optimized backend caching. | TypeScript, Next.js, PostgreSQL, Prisma, Supabase |
+| [Study Drive](https://github.com/tamirsaif/study-drive-app) · [Live Demo](https://study-drive-orcin.vercel.app) | Interactive 3D study simulator featuring procedural cities, A* route planning, adaptive driving, and personalized study analytics. | TypeScript, React, Three.js, Supabase |
+| [Town Lens](https://github.com/anujmish1229/k-dub-hacks-2026) | Geospatial intelligence platform processing NASA–ISRO satellite data to deliver environmental insights. **1st Place, UN SDG Track at K-Dub Hacks 2026.** | Python, React, TypeScript, SwiftUI |
+| [Poltar](https://github.com/anujmish1229/poltar) | Native iOS spatial computing application that transforms LiDAR room scans into interactive, constraint-based furniture layouts. | Swift, SwiftUI, RoomPlan, ARKit |
+| [Extrovert AI](https://devpost.com/software/extrovert) | Conversational AI platform providing personalized interview and communication practice with structured AI feedback. | Python, Flask, React, Supabase, DeepSeek, Tavus |
 
-## Technologies
+## Technical Skills
 
-**Languages:** Python, Java, JavaScript, TypeScript, HTML/CSS
+**Languages:** Python, TypeScript, JavaScript, C, C++, Java, Swift, SQL, HTML/CSS
 
-**Frameworks & Tools:** React, Next.js, Vite, Flask, Tailwind CSS, Supabase, Git
+**Frameworks & Libraries:** React, Next.js, Three.js, SwiftUI, ARKit, Flask, Tailwind CSS
 
-**AI & APIs:** OpenAI API, Tavus API
+**Tools & Databases:** Git, GitHub Actions, Docker, PostgreSQL, Supabase, Prisma, Vercel
 
-## Experience
+## Beyond Projects
 
-**Build4Students | Co-Founder & Lead Organizer**
-- Co-founded an international hackathon for high school students.
-- Reached 750+ participants and secured 10 sponsors and $40,000+ in prizes.
-
-**Hackathons**
-- Built PlanIt, an AI-powered study planning tool, at PennApps.
-- Developed Extrovert AI, an AI-driven communication practice platform, at RythmHacks.
-
-## Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/tamir-saif-639b2931b/)
-- [Devpost](https://devpost.com/saiftamir14)
+- **Co-Founder & Lead Organizer, Build4Students** — organized a hackathon reaching 750+ peak registrants, with 10 sponsors and $40,000+ in prizes.
+- **DECA International Finalist** — placed 5th globally at ICDC 2026 and 6th globally at ICDC 2025 in the Virtual Business Challenge.
