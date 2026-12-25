@@ -12,7 +12,7 @@ challenging applications.
 | --- | --- | --- |
 | [CineMatch](https://github.com/tamirsaif/cinematch-app) · [Live Demo](https://cinematch-ivory-six.vercel.app) | Social film diary with explainable recommendations, personalized taste profiles, and optimized backend caching. | TypeScript, Next.js, PostgreSQL, Prisma, Supabase |
 | [Study Drive](https://github.com/tamirsaif/study-drive-app) · [Live Demo](https://study-drive-orcin.vercel.app) | Interactive 3D study simulator featuring procedural cities, A* route planning, adaptive driving, and personalized study analytics. | TypeScript, React, Three.js, Supabase |
-| [Town Lens](https://github.com/anujmish1229/k-dub-hacks-2026) | Geospatial intelligence platform processing NASA–ISRO satellite data to deliver environmental insights. **1st Place, UN SDG Track at K-Dub Hacks 2026.** | Python, React, TypeScript, SwiftUI |
+| [Town Lens](https://github.com/anujmish1229/k-dub-hacks-2026) · [Live Demo](https://town-lens.vercel.app) | Geospatial intelligence platform processing NASA–ISRO satellite data to deliver environmental insights. **1st Place, UN SDG Track at K-Dub Hacks 2026.** | Python, React, TypeScript, SwiftUI |
 | [Poltar](https://github.com/anujmish1229/poltar) | Native iOS spatial computing application that transforms LiDAR room scans into interactive, constraint-based furniture layouts. | Swift, SwiftUI, RoomPlan, ARKit |
 | [Extrovert AI](https://devpost.com/software/extrovert) | Conversational AI platform providing personalized interview and communication practice with structured AI feedback. | Python, Flask, React, Supabase, DeepSeek, Tavus |
 
